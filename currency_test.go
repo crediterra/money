@@ -156,4 +156,3 @@ func TestCurrencyCode_Sign_and_SignAndCode(t *testing.T) {
 		t.Errorf("expected XYZ, got %v", got)
 	}
 }
-

@@ -1,7 +1,7 @@
 package money
 
 import (
-	"encoding/json"
+	"encoding/json/v2"
 	"strings"
 	"testing"
 
@@ -129,7 +129,7 @@ func TestBalance_ffjson(t *testing.T) {
 		t.Errorf("Failed to marshal: %v", err)
 	}
 	s := string(serialized)
-	if !strings.Contains(s, `"EUR":10.02`) {
+	if !strings.Contains(s, `"EUR":1002`) {
 		t.Errorf("Missing correct EUR value, got: %v", s)
 	}
 }

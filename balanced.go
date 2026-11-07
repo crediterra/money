@@ -13,7 +13,7 @@ type Balanced struct {
 	LastTransferAt time.Time `datastore:"lastTransferAt,omitempty,noindex" json:"lastTransferAt,omitempty"`
 
 	// Do not remove, needed to hide a balance/history menu in Telegram
-	CountOfTransfers int `datastore:"countOfTransfers,omitempty" json:"countOfTransfers,omitempty"`
+	CountOfTransfers int `datastore:"countOfTransfers,omitempty" json:"countOfTransfers,omitzero,omitempty"`
 }
 
 func (v *Balanced) AddToBalance(currency CurrencyCode, value decimal.Decimal64p2) {
